@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kira Takip'i indir</title>
+<meta name="description" content="Kira alacağı takip uygulaması. Android telefonlar için, ücretsiz.">
+<link rel="icon" href="simge.png">
+<style>
+  :root { color-scheme: light dark; --zemin: #f3f4f6; --kart: #fff; --metin: #14171a; --soluk: #59616b; --vurgu: #1f4e79; --yazi: #fff; --cizgi: #e2e5e9; }
+  @media (prefers-color-scheme: dark) { :root { --zemin: #101316; --kart: #1b1f24; --metin: #f1f3f5; --soluk: #a3abb5; --vurgu: #8fc0ee; --yazi: #0c1a27; --cizgi: #2c3239; } }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--zemin); color: var(--metin); font: 18px/1.5 system-ui, sans-serif; }
+  main { max-width: 34rem; margin: 0 auto; padding: 32px 16px 48px; }
+  header { display: flex; align-items: center; gap: 16px; }
+  header img { width: 72px; height: 72px; border-radius: 16px; }
+  h1 { font-size: 30px; line-height: 1.2; margin: 0; }
+  p { margin: 12px 0; } .soluk { color: var(--soluk); font-size: 16px; }
+  .indir { display: block; margin: 24px 0 8px; padding: 18px; border-radius: 12px; background: var(--vurgu); color: var(--yazi); font-size: 20px; font-weight: 700; text-align: center; text-decoration: none; }
+  .indir:focus-visible { outline: 3px solid var(--metin); outline-offset: 3px; }
+  h2 { font-size: 21px; margin: 32px 0 8px; }
+  ol { margin: 0; padding: 0; list-style: none; counter-reset: a; background: var(--kart); border: 1px solid var(--cizgi); border-radius: 12px; }
+  li { counter-increment: a; padding: 14px 16px 14px 52px; position: relative; }
+  li + li { border-top: 1px solid var(--cizgi); }
+  li::before { content: counter(a); position: absolute; left: 18px; font-weight: 700; color: var(--vurgu); }
+</style>
+</head>
+<body>
+<main>
+  <header><img src="simge.png" alt=""><h1>Kira Takip</h1></header>
+  <p>Kiranızı, ödemeleri ve evrakları telefonunuzdan takip edin. Ücretsizdir.</p>
+  <a class="indir" href="https://github.com/kadirevler-source/kira-takip-indir/releases/latest/download/kira-takip.apk">Uygulamayı indir</a>
+  <p class="soluk">Android 9 veya üstü telefonlar içindir, yaklaşık 50 MB. iPhone'da çalışmaz.</p>
+  <h2>Nasıl kurulur?</h2>
+  <ol>
+    <li>Yukarıdaki <b>Uygulamayı indir</b> düğmesine dokunun.</li>
+    <li>İnen <b>kira-takip.apk</b> dosyasını açın.</li>
+    <li>Telefon izin isterse, bu kaynaktan yüklemeye izin verin.</li>
+    <li><b>Yükle</b> yazısına dokunun. Uygulama varsa <b>Güncelle</b> yazar, kayıtlarınız silinmez.</li>
+  </ol>
+  <h2>Davet kodunuz varsa</h2>
+  <p>Uygulamayı açın, <b>Davet kodum var</b> yazısına dokunun ve kiraya vereninizin gönderdiği kodu yazın.</p>
+  <p class="soluk">Uygulamayı yalnız bu sayfadan indirin. Başka yerden gelen dosyayı kurmayın.</p>
+</main>
+</body>
+</html>
